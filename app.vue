@@ -2,7 +2,7 @@
   <header>
     <h1>DatoCMS + Nuxt Starter Kit</h1>
     <nav>
-      <a href="https://www.datocms.com/docs/nuxt"> 📚 Full Integration Guide </a>
+      <a href="https://www.datocms.com/docs/nuxt"> 📚 Full Integration GuideX </a>
     </nav>
     <DraftModeToggler />
   </header>
